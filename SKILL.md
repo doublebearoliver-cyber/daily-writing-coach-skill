@@ -1,5 +1,5 @@
 ---
-name: daily-writing-coach
+name: dbear-daily-writing-coach
 description: Personal daily writing coach for beginner and returning writers who want a sustainable public-writing habit through gentle daily sessions, writer-state checks, topic discovery, judgment training, draft feedback, revision, and adaptation for WeChat Official Accounts and Xiaohongshu. Use when the user wants to start today's writing, has no topic, has only a vague feeling, feels tired or resistant but wants to keep writing, find something worth writing from daily life or recurring themes, choose between life-based writing and external-material judgment, turn an experience or source into a short essay, review or revise a draft, prepare writing for public release, recover after missed days, or reflect briefly on progress. Optimize for one question at a time, beginner confidence, 30-minute routines, low-pressure completion, fear of judgment, and continuity after interruptions.
 ---
 
